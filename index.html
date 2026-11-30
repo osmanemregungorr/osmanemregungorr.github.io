@@ -1,86 +1,806 @@
+
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osman Emre - Portfolyo</title>
+    <meta name="description" content="Osman Emre Güngör — Mechatronics, Embedded Systems and Electronics Portfolio.">
+    <meta name="theme-color" content="#000000">
+    <title>Osman Emre Güngör — Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .lang-switch { text-align: right; margin-bottom: 20px; }
-        .lang-switch button { background: #333; border: 1px solid #fff; color: #fff; cursor: pointer; padding: 5px 10px; margin-left: 5px; }
-        .profile-img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 4px solid #333; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
-        .scroll-reveal { opacity: 0; filter: blur(5px); transform: translateY(30px); transition: all 1s; }
-        .scroll-reveal.active { opacity: 1; filter: blur(0); transform: translateY(0); }
-    </style>
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <div class="container">
-        <!-- Dil Seçimi -->
-        <div class="lang-switch">
-            <button onclick="setLanguage('tr')">TR</button>
-            <button onclick="setLanguage('en')">EN</button>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Osman Emre Güngör</a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#about" data-i18n="About">About</a>
+                <a href="#projects" data-i18n="Projects">Projects</a>
+                <a href="#skills" data-i18n="Skills">Skills</a>
+                <a href="#experience" data-i18n="Experience">Experience</a>
+                <a href="#contact" data-i18n="Contact">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" type="button" aria-label="Change theme">☀</button>
+                <button id="language-toggle" type="button" aria-label="Change language">TR</button>
+                <button id="menu-toggle" type="button" aria-label="Menu"
+                        aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+
+                <p class="eyebrow" data-i18n="Mechatronics & Embedded Systems">
+                    Mechatronics &amp; Embedded Systems
+                </p>
+
+                <h1>Osman Emre<br>Güngör.</h1>
+
+                <h2 data-i18n="Where hardware meets software.">
+                    Where hardware meets software.
+                </h2>
+
+                <p class="hero-description" data-i18n="hero.description">
+                    Exploring electronics, embedded software and intelligent
+                    systems to turn ideas into functional technology.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary"
+                       data-i18n="Explore my work">
+                        Explore my work
+                    </a>
+
+                    <a href="#resume" class="button button-text"
+                       data-i18n="View résumé ↗">
+                        View résumé ↗
+                    </a>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down">↓</a>
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section id="about" class="section about-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="01 / About me">01 / About me</p>
+                    <h2 data-i18n="Curiosity into engineering.">Curiosity into engineering.</h2>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-content">
+                        <p class="about-intro" data-i18n="about.intro">
+                            I'm a mechatronics student at Ege University,
+                            interested in the intersection of hardware and software.
+                        </p>
+
+                        <p data-i18n="about.story">
+                            My interest in technology began with a childhood
+                            fascination for cars and mechanical systems,
+                            and evolved into electronics, microcontrollers
+                            and embedded software.
+                        </p>
+
+                        <p data-i18n="about.experience">
+                            Through my academic projects and internships,
+                            I have gained hands-on experience in electronics
+                            manufacturing, PCB assembly, hardware prototyping,
+                            sensor integration and firmware development.
+                        </p>
+
+                        <p data-i18n="about.focus">
+                            Today, I focus on turning technical ideas into
+                            functional systems while strengthening my software
+                            engineering skills. My main interests include embedded
+                            systems, robotics, IoT, automotive technology and
+                            computer vision.
+                        </p>
+                    </div>
+
+                    <div class="about-image">
+                        <img src="profil.jpeg" alt="Osman Emre Güngör" loading="lazy">
+                    </div>
+
+                </div>
+
+                <div class="about-highlights">
+
+                    <div class="highlight-item">
+                        <span class="highlight-number">2018</span>
+                        <span class="highlight-label" data-i18n="Started exploring electronics">
+                            Started exploring electronics
+                        </span>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span class="highlight-number">02</span>
+                        <span class="highlight-label" data-i18n="Internships">Internships</span>
+                    </div>
+
+                    <div class="highlight-item">
+                        <span class="highlight-number">04</span>
+                        <span class="highlight-label" data-i18n="Selected projects">Selected projects</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="02 / Selected projects">02 / Selected projects</p>
+                    <h2 data-i18n="From ideas to reality.">From ideas to reality.</h2>
+                    <p class="section-description" data-i18n="projects.description">
+                        A selection of my work in embedded systems,
+                        electronics and hardware prototyping.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card project-featured">
+                        <div class="project-top">
+                            <span class="project-number">01</span>
+                            <span class="project-category" data-i18n="Graduation Project">Graduation Project</span>
+                        </div>
+
+                        <div class="project-image project-image-placeholder" aria-hidden="true">
+                            <span>01</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 data-i18n="Smart Plant Isolation Cabinet">Smart Plant Isolation Cabinet</h3>
+                            <p data-i18n="project1.description">
+                                An IoT-enabled plant isolation and environmental
+                                control system, developed as a graduation project.
+                                My primary responsibility was firmware development
+                                and control logic.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>ESP32</span><span>C++</span>
+                                <span>IoT</span><span>Blynk</span>
+                            </div>
+
+                            <button class="project-link" type="button"
+                                    data-project="plant-cabinet"
+                                    data-i18n="View project ↗">
+                                View project ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">02</span>
+                            <span class="project-category" data-i18n="Internship Project">Internship Project</span>
+                        </div>
+
+                        <div class="project-image project-image-placeholder" aria-hidden="true">
+                            <span>02</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 data-i18n="Environmental Monitoring System">Environmental Monitoring System</h3>
+                            <p data-i18n="project2.description">
+                                A microcontroller-based system for collecting
+                                and displaying environmental sensor data,
+                                developed during my internship at Dokuz Eylül University.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span data-i18n="Microcontrollers">Microcontrollers</span>
+                                <span data-i18n="Sensors">Sensors</span>
+                                <span data-i18n="Embedded Systems">Embedded Systems</span>
+                            </div>
+
+                            <button class="project-link" type="button"
+                                    data-project="environment-monitor"
+                                    data-i18n="View project ↗">
+                                View project ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">03</span>
+                            <span class="project-category" data-i18n="Internship Project">Internship Project</span>
+                        </div>
+
+                        <div class="project-image project-image-placeholder" aria-hidden="true">
+                            <span>03</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 data-i18n="Distance Measurement System">Distance Measurement System</h3>
+                            <p data-i18n="project3.description">
+                                An embedded prototype focused on distance
+                                measurement, sensor integration and real-time
+                                data processing.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span data-i18n="Sensors">Sensors</span>
+                                <span data-i18n="Microcontrollers">Microcontrollers</span>
+                                <span data-i18n="Embedded Systems">Embedded Systems</span>
+                            </div>
+
+                            <button class="project-link" type="button"
+                                    data-project="distance-system"
+                                    data-i18n="View project ↗">
+                                View project ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="project-card project-wide">
+                        <div class="project-top">
+                            <span class="project-number">04</span>
+                            <span class="project-category" data-i18n="Internship Project">Internship Project</span>
+                        </div>
+
+                        <div class="project-image project-image-placeholder" aria-hidden="true">
+                            <span>04</span>
+                        </div>
+
+                        <div class="project-content">
+                            <h3 data-i18n="Embedded Learning Systems">Embedded Learning Systems</h3>
+                            <p data-i18n="project4.description">
+                                Educational electronics and microcontroller
+                                prototypes developed to support practical
+                                learning through hardware, programming and experimentation.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span data-i18n="Electronics">Electronics</span>
+                                <span data-i18n="Microcontrollers">Microcontrollers</span>
+                                <span data-i18n="Prototyping">Prototyping</span>
+                            </div>
+
+                            <button class="project-link" type="button"
+                                    data-project="learning-systems"
+                                    data-i18n="View project ↗">
+                                View project ↗
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="projects-footer">
+                    <a href="https://github.com/osmanemregungorr"
+                       target="_blank" rel="noopener noreferrer"
+                       class="button button-text"
+                       data-i18n="Explore my GitHub ↗">
+                        Explore my GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section id="skills" class="section skills-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="03 / Technical skills">03 / Technical skills</p>
+                    <h2 data-i18n="A multidisciplinary foundation.">A multidisciplinary foundation.</h2>
+                    <p class="section-description" data-i18n="skills.description">
+                        Connecting electronics, software and mechanical
+                        systems through practical engineering experience.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <span class="skill-index">01</span>
+                        <h3 data-i18n="Electronics & Hardware">Electronics &amp; Hardware</h3>
+                        <p data-i18n="skill1.description">
+                            Hands-on experience in electronic assembly,
+                            component-level rework and hardware troubleshooting.
+                        </p>
+                        <div class="skill-tags">
+                            <span data-i18n="SMD Soldering">SMD Soldering</span>
+                            <span data-i18n="THT Soldering">THT Soldering</span>
+                            <span data-i18n="PCB Assembly">PCB Assembly</span>
+                            <span data-i18n="Hot-Air Rework">Hot-Air Rework</span>
+                            <span data-i18n="Multimeter">Multimeter</span>
+                            <span data-i18n="Bench Power Supply">Bench Power Supply</span>
+                            <span data-i18n="Basic Oscilloscope Use">Basic Oscilloscope Use</span>
+                            <span data-i18n="Hardware Troubleshooting">Hardware Troubleshooting</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-index">02</span>
+                        <h3 data-i18n="Embedded Systems">Embedded Systems</h3>
+                        <p data-i18n="skill2.description">
+                            Microcontroller-based prototyping, sensor integration
+                            and firmware development through academic and personal projects.
+                        </p>
+                        <div class="skill-tags">
+                            <span>ESP32</span><span>ESP32-S3</span>
+                            <span>Arduino</span><span>STM32F401RE</span>
+                            <span>Raspberry Pi</span>
+                            <span data-i18n="Sensor Integration">Sensor Integration</span>
+                            <span data-i18n="IoT Prototyping">IoT Prototyping</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-index">03</span>
+                        <h3 data-i18n="Software & Programming">Software &amp; Programming</h3>
+                        <p data-i18n="skill3.description">
+                            Project-based programming experience with a focus
+                            on developing stronger independent software engineering
+                            and embedded programming skills.
+                        </p>
+                        <div class="skill-tags">
+                            <span>C / C++</span><span>Arduino Framework</span>
+                            <span>MicroPython</span><span>Git</span><span>GitHub</span>
+                            <span data-i18n="Python — Learning">Python — Learning</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-index">04</span>
+                        <h3 data-i18n="Industrial Automation">Industrial Automation</h3>
+                        <p data-i18n="skill4.description">
+                            Academic foundations in industrial control,
+                            automation and mechanical actuation systems.
+                        </p>
+                        <div class="skill-tags">
+                            <span data-i18n="PLC Fundamentals">PLC Fundamentals</span>
+                            <span>Ladder Diagram (LD)</span>
+                            <span>Function Block Diagram (FBD)</span>
+                            <span>Structured Text (ST)</span>
+                            <span data-i18n="HMI Fundamentals">HMI Fundamentals</span>
+                            <span data-i18n="Pneumatics">Pneumatics</span>
+                            <span data-i18n="Hydraulics">Hydraulics</span>
+                            <span data-i18n="Motor Drives">Motor Drives</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-index">05</span>
+                        <h3 data-i18n="Development Tools">Development Tools</h3>
+                        <p data-i18n="skill5.description">
+                            Development environments and tools used for
+                            microcontroller programming, prototyping and project workflows.
+                        </p>
+                        <div class="skill-tags">
+                            <span>Visual Studio Code</span><span>PlatformIO</span>
+                            <span>Arduino IDE</span><span>Keil µVision</span>
+                            <span>STM32CubeMX</span><span>Thonny</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-index">06</span>
+                        <h3 data-i18n="Engineering & Design">Engineering &amp; Design</h3>
+                        <p data-i18n="skill6.description">
+                            Practical and academic experience in electronic
+                            circuit design, mechanical modelling, prototyping
+                            and technical documentation.
+                        </p>
+                        <div class="skill-tags">
+                            <span>Proteus</span>
+                            <span data-i18n="PCB Design Fundamentals">PCB Design Fundamentals</span>
+                            <span data-i18n="SolidWorks Fundamentals">SolidWorks Fundamentals</span>
+                            <span data-i18n="Circuit Design">Circuit Design</span>
+                            <span data-i18n="Hardware Prototyping">Hardware Prototyping</span>
+                            <span data-i18n="Technical Documentation">Technical Documentation</span>
+                            <span data-i18n="Testing & Debugging">Testing &amp; Debugging</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="learning-focus">
+                    <div class="learning-heading">
+                        <p class="section-label" data-i18n="Continuous learning">Continuous learning</p>
+                        <h3 data-i18n="Always building what's next.">Always building what's next.</h3>
+                        <p data-i18n="learning.description">
+                            Technologies and engineering concepts I am currently
+                            exploring or planning to study in greater depth.
+                        </p>
+                    </div>
+
+                    <div class="learning-tags">
+                        <span>Embedded C++</span><span>FreeRTOS</span>
+                        <span>Linux</span><span>Python</span>
+                        <span>UART / I2C / SPI</span><span>MQTT / HTTP</span>
+                        <span data-i18n="Computer Vision">Computer Vision</span>
+                        <span data-i18n="Software Architecture">Software Architecture</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience" class="section experience-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="04 / Experience">04 / Experience</p>
+                    <h2 data-i18n="Learning by doing.">Learning by doing.</h2>
+                    <p class="section-description" data-i18n="experience.description">
+                        Practical experience beyond the classroom, from
+                        electronics manufacturing to embedded system development.
+                    </p>
+                </div>
+
+                <div class="experience-timeline">
+
+                    <article class="experience-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+
+                        <div class="experience-card">
+
+                            <div class="experience-header">
+                                <p class="experience-date" data-i18n="Summer 2026 · 30 Working Days">
+                                    Summer 2026 · 30 Working Days
+                                </p>
+                                <h3 data-i18n="Dokuz Eylül University">Dokuz Eylül University</h3>
+                                <p class="experience-role" data-i18n="Technical Intern">Technical Intern</p>
+                                <p class="experience-department" data-i18n="Department of Management Information Systems">
+                                    Department of Management Information Systems
+                                </p>
+                                <p class="experience-location">İzmir, Türkiye</p>
+                            </div>
+
+                            <p class="experience-description" data-i18n="experience1.description">
+                                Completed a technical internship under the supervision
+                                of Prof. Dr. Vahap Tecim, focusing on microcontroller-based
+                                projects, hardware prototyping and practical technology development.
+                            </p>
+
+                            <ul class="experience-responsibilities">
+                                <li data-i18n="experience1.task1">Developed embedded system prototypes using Arduino and Raspberry Pi platforms.</li>
+                                <li data-i18n="experience1.task2">Participated in project planning, component selection and circuit design.</li>
+                                <li data-i18n="experience1.task3">Worked on sensor integration, firmware development and hardware-software integration.</li>
+                                <li data-i18n="experience1.task4">Built, tested and debugged functional hardware prototypes.</li>
+                                <li data-i18n="experience1.task5">Prepared technical reports documenting project development, implementation and testing.</li>
+                                <li data-i18n="experience1.task6">Delivered completed prototypes for practical and educational use.</li>
+                            </ul>
+
+                            <div class="experience-tags">
+                                <span>Arduino</span><span>Raspberry Pi</span>
+                                <span data-i18n="Embedded Systems">Embedded Systems</span>
+                                <span data-i18n="Prototyping">Prototyping</span>
+                                <span data-i18n="Sensor Integration">Sensor Integration</span>
+                                <span data-i18n="Technical Documentation">Technical Documentation</span>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <article class="experience-item">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+
+                        <div class="experience-card">
+
+                            <div class="experience-header">
+                                <p class="experience-date" data-i18n="February — June 2026">February — June 2026</p>
+                                <h3>Akord Elektronik</h3>
+                                <p class="experience-role" data-i18n="Electronics Manufacturing Intern">Electronics Manufacturing Intern</p>
+                                <p class="experience-department" data-i18n="Electronics Production & PCB Assembly">
+                                    Electronics Production &amp; PCB Assembly
+                                </p>
+                                <p class="experience-location">İzmir, Türkiye</p>
+                            </div>
+
+                            <p class="experience-description" data-i18n="experience2.description">
+                                Completed a semester-long workplace internship
+                                focused on electronics manufacturing, printed
+                                circuit board assembly and component-level soldering.
+                            </p>
+
+                            <ul class="experience-responsibilities">
+                                <li data-i18n="experience2.task1">Assembled electronic circuit boards used in fuel pump systems.</li>
+                                <li data-i18n="experience2.task2">Performed SMD and through-hole component soldering on production circuit boards.</li>
+                                <li data-i18n="experience2.task3">Selected and prepared electronic components according to reference boards and production requirements.</li>
+                                <li data-i18n="experience2.task4">Performed component removal, replacement and soldering rework using hot-air equipment.</li>
+                                <li data-i18n="experience2.task5">Prepared cables, soldered connectors and participated in mechanical assembly.</li>
+                                <li data-i18n="experience2.task6">Completed assigned production tasks independently, with completed assemblies reviewed by experienced staff.</li>
+                            </ul>
+
+                            <div class="experience-tags">
+                                <span data-i18n="SMD Soldering">SMD Soldering</span>
+                                <span data-i18n="THT Soldering">THT Soldering</span>
+                                <span data-i18n="PCB Assembly">PCB Assembly</span>
+                                <span data-i18n="Hot-Air Rework">Hot-Air Rework</span>
+                                <span data-i18n="Electronics Manufacturing">Electronics Manufacturing</span>
+                                <span data-i18n="Component Handling">Component Handling</span>
+                            </div>
+
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section id="education" class="section education-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="05 / Education & Achievements">05 / Education &amp; Achievements</p>
+                    <h2 data-i18n="Built on curiosity.">Built on curiosity.</h2>
+                    <p class="section-description" data-i18n="education.description">
+                        Academic foundations, early experiences and continuous growth.
+                    </p>
+                </div>
+
+                <article class="education-card education-featured">
+
+                    <div class="education-header">
+                        <p class="education-date" data-i18n="2023 — Present">2023 — Present</p>
+                        <h3 data-i18n="Ege University">Ege University</h3>
+                        <p class="education-degree" data-i18n="Associate Degree in Mechatronics">
+                            Associate Degree in Mechatronics
+                        </p>
+                        <p class="education-school" data-i18n="Ege Vocational School">Ege Vocational School</p>
+                        <p class="education-location">İzmir, Türkiye</p>
+                    </div>
+
+                    <p class="education-description" data-i18n="education1.description">
+                        A multidisciplinary academic program combining electronics,
+                        mechanics, programming and industrial automation,
+                        supported by practical laboratory work, technical
+                        projects and workplace internships.
+                    </p>
+
+                    <h4 data-i18n="Relevant coursework">Relevant coursework</h4>
+
+                    <div class="education-tags">
+                        <span data-i18n="Electronics">Electronics</span>
+                        <span data-i18n="Microcontrollers">Microcontrollers</span>
+                        <span data-i18n="Embedded Programming">Embedded Programming</span>
+                        <span data-i18n="Industrial Automation">Industrial Automation</span>
+                        <span data-i18n="PLC Programming">PLC Programming</span>
+                        <span data-i18n="Pneumatics & Hydraulics">Pneumatics &amp; Hydraulics</span>
+                        <span data-i18n="Motor Drives">Motor Drives</span>
+                        <span data-i18n="Machine Elements">Machine Elements</span>
+                        <span data-i18n="Materials Technology">Materials Technology</span>
+                        <span data-i18n="Computer-Aided Design">Computer-Aided Design</span>
+                    </div>
+
+                </article>
+
+                <div class="achievements-grid">
+
+                    <article class="achievement-card">
+                        <p class="achievement-date">2018 · Manisa, Türkiye</p>
+                        <h3 data-i18n="FATİH Coding Camp">FATİH Coding Camp</h3>
+                        <p class="achievement-role" data-i18n="Participant · İzmir Team">Participant · İzmir Team</p>
+                        <p data-i18n="achievement1.description">
+                            Participated in a coding and technology camp as part
+                            of a four-person team representing İzmir. Presented
+                            project work to visitors, explored other teams'
+                            projects and gained early experience in collaborative
+                            technology development.
+                        </p>
+                        <div class="achievement-tags">
+                            <span data-i18n="Coding">Coding</span>
+                            <span data-i18n="Teamwork">Teamwork</span>
+                            <span data-i18n="Project Presentation">Project Presentation</span>
+                            <span data-i18n="Technology">Technology</span>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <p class="achievement-date" data-i18n="Event Organization">Event Organization</p>
+                        <h3>Orange Summit</h3>
+                        <p class="achievement-role" data-i18n="Organizing Team Member">Organizing Team Member</p>
+                        <p class="achievement-school">85. Yıl Anadolu Lisesi</p>
+                        <p data-i18n="achievement2.description">
+                            Contributed to a five-person organizing team,
+                            supporting event preparation, visual design,
+                            decorations and coordination. Designed promotional
+                            materials that were printed and displayed at the school.
+                        </p>
+                        <div class="achievement-tags">
+                            <span data-i18n="Teamwork">Teamwork</span>
+                            <span data-i18n="Event Organization">Event Organization</span>
+                            <span data-i18n="Visual Design">Visual Design</span>
+                            <span data-i18n="Communication">Communication</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RESUME -->
+
+        <section id="resume" class="section resume-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label" data-i18n="06 / Résumé">06 / Résumé</p>
+                    <h2 data-i18n="My journey, on paper.">My journey, on paper.</h2>
+                    <p class="section-description" data-i18n="resume.description">
+                        A closer look at my technical background, experience and education.
+                    </p>
+                </div>
+
+                <div class="resume-grid">
+
+                    <article class="resume-card">
+                        <div class="resume-card-header">
+                            <span class="resume-icon">PDF</span>
+                            <span class="resume-language">EN</span>
+                        </div>
+                        <h3 data-i18n="English CV">English CV</h3>
+                        <p data-i18n="resume.english.description">
+                            Prepared for international career opportunities and applications.
+                        </p>
+                        <button class="resume-download" type="button" disabled data-i18n="Coming soon">
+                            Coming soon
+                        </button>
+                    </article>
+
+                    <article class="resume-card">
+                        <div class="resume-card-header">
+                            <span class="resume-icon">PDF</span>
+                            <span class="resume-language">TR</span>
+                        </div>
+                        <h3 data-i18n="Turkish CV">Turkish CV</h3>
+                        <p data-i18n="resume.turkish.description">
+                            Prepared for professional opportunities and applications in Türkiye.
+                        </p>
+                        <button class="resume-download" type="button" disabled data-i18n="Coming soon">
+                            Coming soon
+                        </button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="section contact-section">
+            <div class="container">
+
+                <div class="contact-content">
+                    <p class="section-label" data-i18n="07 / Contact">07 / Contact</p>
+                    <h2 data-i18n="Let's build something meaningful.">Let's build something meaningful.</h2>
+                    <p class="contact-description" data-i18n="contact.description">
+                        Open to professional opportunities, technical
+                        collaborations and meaningful conversations.
+                    </p>
+
+                    <a href="mailto:osmanemregungor.contact@gmail.com"
+                       class="button button-primary" data-i18n="Get in touch ↗">
+                        Get in touch ↗
+                    </a>
+
+                    <a href="mailto:osmanemregungor.contact@gmail.com" class="contact-email">
+                        osmanemregungor.contact@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-grid">
+
+                    <a href="https://github.com/osmanemregungorr"
+                       target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <h3>GitHub</h3>
+                        <p data-i18n="Explore my projects and code.">Explore my projects and code.</p>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <div class="contact-card contact-card-disabled">
+                        <h3>LinkedIn</h3>
+                        <p data-i18n="Professional network.">Professional network.</p>
+                        <span class="coming-soon" data-i18n="Coming soon">Coming soon</span>
+                    </div>
+
+                    <a href="mailto:osmanemregungor.contact@gmail.com" class="contact-card">
+                        <h3 data-i18n="Email">Email</h3>
+                        <p data-i18n="Get in touch directly.">Get in touch directly.</p>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">Osman Emre Güngör</a>
+                    <p data-i18n="Where hardware meets software.">Where hardware meets software.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#about" data-i18n="About">About</a>
+                    <a href="#projects" data-i18n="Projects">Projects</a>
+                    <a href="#skills" data-i18n="Skills">Skills</a>
+                    <a href="#experience" data-i18n="Experience">Experience</a>
+                    <a href="#education" data-i18n="Education">Education</a>
+                    <a href="#contact" data-i18n="Contact">Contact</a>
+                </div>
+
+                <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="current-year">2026</span> Osman Emre Güngör.</p>
+                <p>İzmir, Türkiye</p>
+                <p data-i18n="All rights reserved.">All rights reserved.</p>
+            </div>
+
         </div>
+    </footer>
 
-        <div class="scroll-reveal" style="text-align: center;">
-            <img src="profil.jpeg" alt="Osman Emre" class="profile-img">
+
+    <!-- PROJECT DETAIL DIALOG -->
+
+    <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-inner">
+            <button id="dialog-close" class="dialog-close" type="button" aria-label="Close">×</button>
+            <p id="dialog-category" class="section-label"></p>
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-description"></p>
+            <div id="dialog-tags" class="project-technologies"></div>
+            <p class="dialog-note" data-i18n="dialog.note">
+                Additional technical documentation and project photographs will be added later.
+            </p>
         </div>
-        
-        <h1 class="scroll-reveal i18n" data-key="merhaba">Merhaba, ben Osman Emre</h1>
-        
-        <p class="scroll-reveal i18n" data-key="hakkimda">Ege Üniversitesi Mekatronik programı öğrencisiyim. Gömülü sistemler ve IoT alanlarında uzmanlaşmaya odaklandım. STM32, ESP32 ve Arduino üzerinde C/C++ ve Python projeleri geliştiriyorum.</p>
-        
-        <ul class="scroll-reveal" style="list-style-type: none; padding: 0;">
-            <li><a href="cv.html" class="i18n" data-key="cv_link">📄 Hakkımda & Detaylı CV</a></li>
-        </ul>
+    </dialog>
 
-        <h3 class="scroll-reveal i18n" data-key="projeler_baslik">PROJELERİM:</h3>
-        <ul class="scroll-reveal">
-            <li><a href="portfolyo.html">Portfolyo Web Sitesi (Bu Site) 💻</a></li>
-            <li><a href="alerji-bitki-kabini.html" class="i18n" data-key="proje1">Alerji Bitki Kabini (ESP32&IoT) 🌿</a></li>
-            <li><a href="ogrenci-setleri.html" class="i18n" data-key="proje2">Öğrenci Setleri 📚 (DEÜ YBS Stajı)</a></li>
-        </ul>
-
-        <a href="https://github.com/osmanemregungorr" target="_blank" class="scroll-reveal i18n" data-key="github">GitHub Profilim 👤→</a>
-    </div>
-
-    <script>
-        const translations = {
-            "tr": {
-                "merhaba": "Merhaba, ben Osman Emre",
-                "hakkimda": "Ege Üniversitesi Mekatronik programı öğrencisiyim. Gömülü sistemler ve IoT alanlarında uzmanlaşmaya odaklandım. STM32, ESP32 ve Arduino üzerinde C/C++ ve Python projeleri geliştiriyorum.",
-                "cv_link": "📄 Hakkımda & Detaylı CV",
-                "projeler_baslik": "PROJELERİM:",
-                "proje1": "Alerji Bitki Kabini (ESP32&IoT) 🌿",
-                "proje2": "Öğrenci Setleri 📚 (DEÜ YBS Stajı)",
-                "github": "GitHub Profilim 👤→"
-            },
-            "en": {
-                "merhaba": "Hello, I'm Osman Emre",
-                "hakkimda": "I am a student at Ege University Mechatronics program. I focus on embedded systems and IoT. I develop C/C++ and Python projects on STM32, ESP32, and Arduino.",
-                "cv_link": "📄 About Me & Detailed CV",
-                "projeler_baslik": "MY PROJECTS:",
-                "proje1": "Allergy & Plant Isolation Chamber (ESP32&IoT) 🌿",
-                "proje2": "Student Kits 📚 (DEU MIS Internship)",
-                "github": "My GitHub Profile 👤→"
-            }
-        };
-
-        function setLanguage(lang) {
-            document.querySelectorAll('.i18n').forEach(el => {
-                const key = el.getAttribute('data-key');
-                if (translations[lang][key]) el.innerText = translations[lang][key];
-            });
-            localStorage.setItem('lang', lang);
-        }
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
-        });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            setLanguage(localStorage.getItem('lang') || 'tr');
-            document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
-        });
-    </script>
 </body>
 </html>
