@@ -1343,3 +1343,11 @@ a.contact-card:hover {
         transform: none;
     }
 }
+
+/* Selected project diagrams and repository links */
+.project-diagram { height: auto; aspect-ratio: 1200 / 760; background: #101114; }
+.project-diagram img { object-fit: contain; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: auto; }
+.project-actions .project-link { margin-top: 0; }
+#dialog-repository { display: inline-block; }
+@media (max-width: 760px) { .project-diagram { height: auto; } }
